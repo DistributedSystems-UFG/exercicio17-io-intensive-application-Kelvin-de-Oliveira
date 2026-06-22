@@ -1,0 +1,5 @@
+Brazil,Brasilia,215000000
+USA,Washington,331000000
+France,Paris,67000000
+Germany,Berlin,83000000
+Japan,Tokyo,125000000
